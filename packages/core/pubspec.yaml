@@ -1,0 +1,6 @@
+name: core
+
+environment:
+  sdk: ^3.10.7
+
+resolution: workspace

@@ -1,0 +1,19 @@
+name: my_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.10.7
+
+workspace:
+  - apps/mobile_app
+  - packages/core
+  - packages/auth
+  - packages/shared_ui
+
+dev_dependencies:
+  melos: ^7.5.0
+
+melos:
+  scripts:
+    analyze: flutter analyze
+    test: flutter test

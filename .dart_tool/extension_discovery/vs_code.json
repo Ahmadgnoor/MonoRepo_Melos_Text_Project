@@ -1,0 +1,1 @@
+{"version":2,"entries":[{"package":"my_workspace","rootUri":"../","packageUri":"lib/"},{"package":"mobile_app","rootUri":"../apps/mobile_app/","packageUri":"lib/"},{"package":"core","rootUri":"../packages/core/","packageUri":"lib/"},{"package":"auth","rootUri":"../packages/auth/","packageUri":"lib/"},{"package":"shared_ui","rootUri":"../packages/shared_ui/","packageUri":"lib/"}]}
